@@ -1,0 +1,24 @@
+[project]
+name = "restaurant-sales-insights"
+version = "0.1.0"
+description = "Interactive Streamlit recreation of the Power BI Sales Insights restaurant dashboard."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.40,<2",
+    "pandas>=2.2,<3",
+    "plotly>=5.24,<7",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "openpyxl>=3.1",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
