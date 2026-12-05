@@ -108,11 +108,12 @@ uv run python scripts/prepare_data.py
 
 ## Deploy to Streamlit Community Cloud (free)
 
-1. Push this folder to a GitHub repository.
-2. Go to <https://share.streamlit.io> → **New app**.
-3. Select the repository and branch.
-4. Set the main file path to `restaurant-sales-insights/app.py` (or `app.py` if the folder is the repository root).
-5. Deploy. No secrets, database or paid service is required.
+The project is already published at <https://github.com/faraz-aptech/Sales-Insights>.
+
+1. Go to <https://share.streamlit.io> → **New app**.
+2. Choose **GitHub** and select `faraz-aptech/Sales-Insights`, branch `main`.
+3. Set the main file path to `app.py`.
+4. Deploy. No secrets, database or paid service is required.
 
 `requirements.txt` pins the three runtime dependencies, so the free tier is enough.
 
